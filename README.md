@@ -1,5 +1,14 @@
 ## Hi there 👋
 
+# 📍 I've Moved!
+
+This account is no longer active. You can know about me and find my latest projects, including **MediExplain AI**, on my professional profile:
+
+## 👉 [github.com/SparshSharmaOfficial](https://github.com/SparshSharmaOfficial)
+
+---
+*If you were looking for my older repositories, they have been migrated to the account above.*
+
 <!--
 **UltimateNinja7701/UltimateNinja7701** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
